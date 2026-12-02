@@ -1,0 +1,23 @@
+# 環境變數與機密
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+id_rsa
+id_rsa.pub
+
+# 作業系統雜檔
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 暫存檔
+*~
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
