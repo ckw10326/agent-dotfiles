@@ -1,8 +1,8 @@
 # 維護本倉庫的規則
 
-本倉庫是什麼、裡面有哪些檔案、如何開新專案與如何更新規則，請先讀 `README.md`，這裡不重複說明。
+本倉庫是什麼、裡面有哪些檔案與如何使用，請先讀 `README.md`，這裡不重複說明。
 
-你正在維護的是中央規則倉庫 `agent-dotfiles`。以下規則只適用於這個倉庫本身。
+你正在維護的是個人 AI 技能與參考資料倉庫 `agent-dotfiles`（全倉庫只有這一份 `AGENTS.md`）。
 
 ## 基本原則
 
@@ -14,23 +14,18 @@
 
 ## 檔案與命名
 
-- 新增檔案或資料夾時，名稱使用 kebab-case（全小寫，詞與詞用連字號 `-` 分隔），例如 `document-organize`。
+- 新增檔案或資料夾時，名稱使用 kebab-case（全小寫，詞與詞用連字號 `-` 分隔），例如 `document-organize`、`project-docs-standards.md`。
 - 不要使用空白。
 - 文字檔使用 UTF-8 編碼，且不含 BOM。
-
-## 單一來源
-
-- 各專案要複製的通用規則，只寫在 `rules/AGENTS.base.md`。
-- `templates/document-project/AGENTS.md` 裡的通用規則區塊，必須與 `rules/AGENTS.base.md` 內容一致。改了其中一份，另一份也要一起改，並更新版本日期。
-- 使用說明寫在 `README.md`。本檔只寫維護規則，不要重複說明操作步驟。
+- 原始參考資料放 `references/`，須標註來源網址與擷取日期。
+- AI 任務流程技能放 `skills/<skill-name>/SKILL.md`。
 
 ## 防止文件不同步
 
 每次變更本倉庫的結構、檔案位置或檔案用途之後，必須提醒使用者更新以下文件（待使用者同意後再改）：
 
-- `README.md`：給人看的說明是否仍正確。
+- `README.md`：給人看的說明與檔案清單是否仍正確。
 - 本檔 `AGENTS.md`：維護規則是否仍正確。
-- 若通用規則也有改，一併檢查 `rules/AGENTS.base.md` 與範本是否一致。
 
 ## 改完檢查並回報
 
