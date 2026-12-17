@@ -1,31 +1,33 @@
-# agent-dotfiles
+# agent-dotfiles — 個人 AI 專案工具箱
 
-這是一份**個人 AI 技能（Skill）與參考資料倉庫**，專門用來收藏、整理與迭代給 AI 使用的流程技能，以及相關的公開業界標準參考資料。
+這是一只**工具箱**：未來創造新專案時，從這裡拿現成的工具去用，不必每次從零想專案架構、規則與文件怎麼寫。
+
+工具分兩種：`skills/` 是給 AI 執行的流程（怎麼做），`templates/` 是複製填空的骨架（做成什麼樣）。`references/` 是工具背後的原料區——公開業界標準的原始截錄與出處，平常不用讀，查依據或萃取新工具時才翻。
 
 本倉庫是公開的，請不要放入帳號、密碼、金鑰、個人電腦路徑，或實際工作文件的內容。
 
-使用說明寫在這份 `README.md`。給 AI 維護本倉庫用的規則，寫在根目錄唯一一份 `AGENTS.md`。
+維護本倉庫的規則寫在根目錄 `AGENTS.md`；本檔只寫給人看的入口說明。
 
-## 裡面有什麼
+## 我想做什麼，拿哪件工具
 
-- `README.md`：給人看的說明（本檔）。
-- `AGENTS.md`：給 AI 看的維護規則（全倉庫唯一一份規則檔）。
-- `skills/`：給 AI 執行特定任務用的技能（SOP），每個技能一個資料夾，內含 `SKILL.md`。
-  - `skills/document-organize/SKILL.md`：整理文件與資料用的固定步驟。
-- `references/`：公開的原始參考資料與標準截錄（供後續整理與知識萃取用）。
-  - `references/project-docs-standards.md`：軟體專案文件結構業界標準來源地圖總覽。
-  - `references/agents-md.md`：AGENTS.md 開放規範。
-  - `references/readme-standards.md`：GitHub Docs（About READMEs）與 Standard Readme 規格。
-  - `references/keep-a-changelog.md`：Keep a Changelog 1.1.0。
-  - `references/semver.md`：Semantic Versioning 2.0.0。
-  - `references/adr-standards.md`：ADR GitHub Organization 與 Michael Nygard（2011）原文。
-  - `references/diataxis.md`：Diátaxis 技術文件框架四象限。
-  - `references/design-docs-at-google.md`：Design Docs at Google。
-  - `references/google-sre-playbooks.md`：Google SRE Book Playbook / Runbook 維運原則。
-  - `references/anthropic-long-running-agents.md`：Anthropic《Effective harnesses for long-running agents》。
+| 情境 | 工具 | 產出 |
+|---|---|---|
+| 開新專案，要給 AI 一份操作手冊 | [`templates/project-agents-md/`](templates/project-agents-md/README.md) 範本＋[`skills/create-project-manual/`](skills/create-project-manual/SKILL.md) 技能 | 新專案根目錄的 `AGENTS.md` |
+| 把散亂文件分類、命名、建索引 | [`skills/document-organize/`](skills/document-organize/SKILL.md) | `work/` 工作檔、`output/` 成品與索引 |
+| 查某個標準的出處，或想萃取新工具 | [`references/`](references/README.md) 索引 | 原始截錄與萃取狀態 |
 
-## 怎麼使用
+## 工具箱裡有什麼
 
-- **使用技能**：在任何專案請 AI 整理文件時，讓它依照 `skills/document-organize/SKILL.md` 的步驟執行。
-- **新增技能**：在 `skills/` 下建立新的 kebab-case 資料夾（例如 `skills/<skill-name>/SKILL.md`），並同步更新本檔清單。
-- **新增參考資料**：將公開參考資料以 kebab-case 命名存放在 `references/`，標註來源網址與擷取日期，並同步更新本檔清單。
+- `skills/`：AI 任務流程技能，每個技能一個資料夾，內含 `SKILL.md`。
+- `templates/`：可複製到新專案填空的範本，每件範本一個資料夾，含填寫指南；範本本體用 `<名稱>.template.md` 命名，避免被 AI 誤認為現行規則檔。
+- `references/`：公開原始參考資料（原料區）。每篇的用途與萃取狀態見 [`references/README.md`](references/README.md)。
+
+## 怎麼新增工具
+
+工具不是文章：進工具箱的東西必須在真實專案用過至少一次，新手照著做能完成，並標明何時用、輸入、產出與完成檢查。還沒驗證的想法先留在 `references/` 當原料，等真的需要、真的用過，再萃取成工具。完整准入標準見 `AGENTS.md`。
+
+新增工具後，同步更新本檔的情境表；若工具萃取自某篇 reference，一併更新 `references/README.md` 的狀態。
+
+## 怎麼新增參考資料
+
+將公開參考資料以 kebab-case 命名存放在 `references/`，標註來源網址與擷取日期，並在 `references/README.md` 登記狀態（已萃取／候選工具／背景原則）。
