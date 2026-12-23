@@ -2,7 +2,7 @@
 
 本倉庫是什麼、裡面有哪些工具與如何使用，請先讀 `README.md`，這裡不重複說明。
 
-你正在維護的是個人 AI 專案工具箱 `agent-dotfiles`。與 ai-skills 的分工：本倉庫 `skills/` 放開新專案／維護專案用的工具技能；個人日常技能放 ai-skills（個人日常技能庫）。原則上不重複存放；例外：負責人明說也要放進 ai-skills 的技能（例如 audit-project-docs），兩邊各存一份並保持內容同步，修改時兩邊一起改。（全倉庫只有這一份現行規則檔 `AGENTS.md`；`templates/` 內的 `*.template.md` 是給新專案複製的範本，不是本倉庫的規則）。
+你正在維護的是「開專案的方法工具箱」`agent-dotfiles`（倉庫名為歷史名稱，本倉庫不是 dotfiles 設定檔部署庫；定位說明見 `README.md` 開頭）。與 ai-skills 的分工：本倉庫 `skills/` 放開新專案／維護專案用的工具技能；個人日常技能放 ai-skills（個人日常技能庫）。原則上不重複存放；例外：負責人明說也要放進 ai-skills 的技能（例如 audit-project-docs），兩邊各存一份並保持內容同步，修改時兩邊一起改。（全倉庫只有這一份現行規則檔 `AGENTS.md`；`templates/` 內的 `*.template.md` 是給新專案複製的範本，不是本倉庫的規則）。
 
 ## 基本原則
 
