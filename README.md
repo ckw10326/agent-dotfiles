@@ -15,7 +15,7 @@
 | 情境 | 工具 | 產出 |
 |---|---|---|
 | 開新專案，要給 AI 一份操作手冊 | [`templates/project-agents-md/`](templates/project-agents-md/README.md) 範本＋[`skills/create-project-manual/`](skills/create-project-manual/SKILL.md) 技能 | 新專案根目錄的 `AGENTS.md` |
-| 把散亂文件分類、命名、建索引 | [`skills/document-organize/`](skills/document-organize/SKILL.md) | `work/` 工作檔、`output/` 成品與索引 |
+| 把散亂文件分類、命名、建索引 | [`skills/document-organize/`](skills/document-organize/SKILL.md) | 依專案手冊位置的工作檔、成品與索引 |
 | 檢視既有專案文件有沒有漏洞、矛盾、含糊 | [`skills/audit-project-docs/`](skills/audit-project-docs/SKILL.md) 技能 | 問題清單（位置、類型、影響、修法）＋最可能做錯的三處 |
 | 查某個標準的出處，或想萃取新工具 | [`references/`](references/README.md) 索引 | 原始截錄與萃取狀態 |
 

@@ -7,6 +7,8 @@ description: 為新專案建立 AI 操作手冊（AGENTS.md）的技能。當使
 
 用工具箱的範本 `templates/project-agents-md/`，陪負責人產出新專案的第一版 `AGENTS.md`。目標導向、非制式結構：先答問題填空，小專案只需前四章，邊用邊補，不要一次寫完美。
 
+來源：工具箱範本 `templates/project-agents-md/`（出處見範本指南）。驗證狀態：尚未在本工具箱記錄使用結果，第一次用完後在這裡補記日期與結果。
+
 範本位置：本技能在 agent-dotfiles 倉庫內時，範本在 `../../templates/project-agents-md/`（指南 `README.md`、本體 `AGENTS.template.md`、範例 `example-meeting-notes.md`）。若本技能被複製到其他環境、找不到範本，先問負責人範本在哪，不要憑記憶重寫一份。
 
 ## 何時使用
@@ -25,7 +27,7 @@ description: 為新專案建立 AI 操作手冊（AGENTS.md）的技能。當使
 
 ### 1. 確認專案現況
 
-先看專案裡已有什麼（README、既有文件、目錄結構），能從檔案確認的不要問負責人。確認：專案放哪、是 Private 還是 Public、是否用 git 版控、已有文件有哪些。
+先看專案裡已有什麼（README、既有文件、目錄結構），能從檔案確認的不要問負責人。確認：專案放哪、是 Private 還是 Public、是否用 git 版控、已有文件有哪些。再依範本指南的「先看你的專案是哪一種」表判斷專案種類（可以同時是兩種），把該種類要特別寫清楚的事列入第 2 步一起問。
 
 ### 2. 回答 5 個問題
 
